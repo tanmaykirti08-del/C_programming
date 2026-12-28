@@ -1,0 +1,9 @@
+Enter a string: abc
+
+All substrings of "abc" are:
+a
+ab
+abc
+b
+bc
+c

@@ -1,0 +1,17 @@
+Enter the number of elements: 5
+Enter 5 elements (sorted for Binary Search): 10 20 30 40 50
+
+***** MENU *****
+1. Linear Search
+2. Binary Search
+3. Exit
+Enter your choice: 1
+Enter the element to search: 30
+Element 30 found at position 3.
+
+Enter your choice: 2
+Enter the element to search: 45
+Element 45 not found in the array.
+
+Enter your choice: 3
+Exiting program...

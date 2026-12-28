@@ -1,0 +1,2 @@
+Enter a number: 45
+45 is a two-digit number.

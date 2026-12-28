@@ -1,0 +1,5 @@
+Enter marks of 5 subjects: 78 85 90 72 88
+
+Total Marks = 413 / 500
+Percentage  = 82.60%
+Division    = First Division

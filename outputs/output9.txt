@@ -1,0 +1,5 @@
+Enter the number of elements: 5
+Enter 5 elements: 12 45 7 89 34
+
+First Maximum  = 89
+Second Maximum = 45

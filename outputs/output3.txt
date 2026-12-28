@@ -1,0 +1,9 @@
+***** TELEVISION DISCOUNT MENU *****
+1. LED TV      (10% discount)
+2. Smart TV    (15% discount)
+3. 4K TV       (20% discount)
+Enter your choice: 2
+Enter the price of the television: 40000
+
+Discount  = 6000.00
+Net Price = 34000.00

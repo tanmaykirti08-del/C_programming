@@ -1,0 +1,3 @@
+Enter a number: 121
+Reverse = 121
+121 is a palindrome number.

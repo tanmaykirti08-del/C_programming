@@ -1,0 +1,3 @@
+Enter the limit: 5
+Reverse of cubes of natural numbers:
+125 64 27 8 1

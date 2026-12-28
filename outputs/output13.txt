@@ -1,0 +1,5 @@
+Enter the number of elements: 10
+Enter 10 elements: 4 7 4 9 2 7 11 13 2 15
+
+Unique elements: 4 7 9 2 11 13 15
+Prime elements : 7 2 11 13

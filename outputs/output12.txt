@@ -1,0 +1,15 @@
+Enter the number of elements: 5
+Enter 5 elements: 64 25 12 22 11
+
+***** MENU *****
+1. Selection Sort
+2. Bubble Sort
+3. Exit
+Enter your choice: 1
+Sorted array (Selection Sort): 11 12 22 25 64
+
+Enter your choice: 2
+Sorted array (Bubble Sort): 11 12 22 25 64
+
+Enter your choice: 3
+Exiting program...

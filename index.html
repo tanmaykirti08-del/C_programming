@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://kit.fontawesome.com/e98ca68c2a.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>C Programming Assignments</h1>
+            <div class="inner">
+                <h4>Tanmay Sharma - BCA First Semester - Dezyne &Eacute;cole College</h4>
+            </div>
+        </div>
+        <div class="main">
+            <div class="left-pane">
+                <h3>My Programs</h3>
+                <ul class="menu">
+                    <li onclick="loadFile(filenames[0], quesNames[0], outputFiles[0])">Program1</li>
+                    <li onclick="loadFile(filenames[1], quesNames[1], outputFiles[1])">Program2</li>
+                    <li onclick="loadFile(filenames[2], quesNames[2], outputFiles[2])">Program3</li>
+                    <li onclick="loadFile(filenames[3], quesNames[3], outputFiles[3])">Program4</li>
+                    <li onclick="loadFile(filenames[4], quesNames[4], outputFiles[4])">Program5</li>
+                    <li onclick="loadFile(filenames[5], quesNames[5], outputFiles[5])">Program6</li>
+                    <li onclick="loadFile(filenames[6], quesNames[6], outputFiles[6])">Program7</li>
+                    <li onclick="loadFile(filenames[7], quesNames[7], outputFiles[7])">Program8</li>
+                    <li onclick="loadFile(filenames[8], quesNames[8], outputFiles[8])">Program9</li>
+                    <li onclick="loadFile(filenames[9], quesNames[9], outputFiles[9])">Program10</li>
+                    <li onclick="loadFile(filenames[10], quesNames[10], outputFiles[10])">Program11</li>
+                    <li onclick="loadFile(filenames[11], quesNames[11], outputFiles[11])">Program12</li>
+                    <li onclick="loadFile(filenames[12], quesNames[12], outputFiles[12])">Program13</li>
+                    <li onclick="loadFile(filenames[13], quesNames[13], outputFiles[13])">Program14</li>
+                    <li onclick="loadFile(filenames[14], quesNames[14], outputFiles[14])">Program15</li>
+                    <li onclick="loadFile(filenames[15], quesNames[15], outputFiles[15])">Program16</li>
+                    <li onclick="loadFile(filenames[16], quesNames[16], outputFiles[16])">Program17</li>
+                    <li onclick="loadFile(filenames[17], quesNames[17], outputFiles[17])">Program18</li>
+                    <li onclick="loadFile(filenames[18], quesNames[18], outputFiles[18])">Program19</li>
+                    <li onclick="loadFile(filenames[19], quesNames[19], outputFiles[19])">Program20</li>
+
+                </ul>
+            </div>
+            <div class="right-pane">
+
+                <div class="heading">
+                    <h2>My C Programs</h2>
+                    <p>Select a program to view its question and code.</p>
+                </div>
+
+                <!-- Question -->
+                <div class="question" id="question">
+                    Welcome to My C Programming Assignments!
+                </div>
+
+                <!-- Code and Output -->
+                <div class="program-area">
+
+                    <!-- Code Box -->
+                    <div class="code-section">
+
+                        <h3>Program Code</h3>
+
+                        <div class="code-box">
+                            <pre id="output">Your selected program code will appear here...</pre>
+                        </div>
+
+                    </div>
+
+                    <!-- Output Box -->
+                    <div class="result-section" id="result-section">
+
+                        <h3>Program Output</h3>
+
+                        <div class="result-box">
+                            <pre id="result">Select a program to view its sample output.</pre>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+        </div>
+        <div class="footer">
+            <div class="footer-content">&copy; 2026. Design & Developed By - Tanmay Sharma</div>
+            <div class="footer-links">
+                <a href="tel:+917976092454" target="_blank"><i class="fas fa-phone"></i></a>
+                <a href="https://wa.me/7976092454" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                <a href="mailto:kotwanijaislin@gmail.com" target="_blank"><i class="fas fa-envelope"></i></a>
+                <a href="https://github.com/jaislin008" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/jaislin-kotwani-2375bb426/" target="_blank"><i class="fab fa-linkedin"></i></a>
+            </div>
+            <p></p>
+        </div>
+    </div>
+</body>
+</html>
+
+<script>
+
+    let filenames = ["programs/program1.c", "programs/program2.c", "programs/program3.c", "programs/program4.c", "programs/program5.c", "programs/program6.c", "programs/program7.c", "programs/program8.c", "programs/program9.c", "programs/program10.c","programs/program11.c","programs/program12.c","programs/program13.c","programs/program14.c","programs/program15.c","programs/program16.c","programs/program17.c","programs/program18.c","programs/program19.c","programs/program20.c"];
+
+    let quesNames = ["Write a program to calculate student marks, total marks, percentage and division.", "Write a program to check whether a number is a one-digit, two-digit or three-digit number.", "Write a menu-driven program to calculate the discount and net price of a television.", "Write a program to check whether a number is a palindrome or not.", "Write a program to check whether a number is prime or not.", "Write a program to display all Armstrong numbers within a given limit.", "Write a program to print a diamond pattern using the character X.", "Write a program to convert a decimal number into binary.", "Write a program to find the first and second maximum elements in an array.", "Write a menu-driven program to perform Linear Search and Binary Search on an array.", "Write a program to insert a new element at a specified position in an array.", "Write a menu-driven program to sort array elements using Selection Sort and Bubble Sort.", "Write a program to display unique and prime elements of an array.", "Write a program to display all consecutive digit substrings of a given number.", "Write a program to multiply two matrices.", "Write a program to calculate the sum of each row of a matrix.", "Write a program to calculate the sum of each column of a matrix.", "Write a program to display all possible substrings of a given string.", "Write a program to print the reverse of cubes of natural numbers.", "Write a program to print the Fibonacci series up to the entered limit."];
+    let outputFiles = ["outputs/output1.txt", "outputs/output2.txt", "outputs/output3.txt", "outputs/output4.txt", "outputs/output5.txt", "outputs/output6.txt", "outputs/output7.txt", "outputs/output8.txt", "outputs/output9.txt", "outputs/output10.txt", "outputs/output11.txt", "outputs/output12.txt", "outputs/output13.txt", "outputs/output14.txt", "outputs/output15.txt", "outputs/output16.txt", "outputs/output17.txt", "outputs/output18.txt", "outputs/output19.txt", "outputs/output20.txt"];
+    for (let i = 1; i <= 20; i++) {
+        outputFiles.push("outputs/output" + i + ".txt");
+}
+    function loadFile(filename, question, outputFile) {
+    fetch(filename)
+    .then(response => {
+        if (!response.ok)
+            throw new Error("Cannot load file");
+        return response.text();
+    })
+    .then(data => {
+        document.getElementById("question").textContent = question;
+        document.getElementById("output").textContent = data;
+    })
+    .catch(error => {
+        document.getElementById("output").textContent =
+            error.message;
+    });
+
+    fetch(outputFile)
+        .then(response => {
+            if (!response.ok) throw new Error("Output not available");
+            return response.text();
+        })
+        .then(data => {
+            document.getElementById("result").textContent = data;
+        })
+        .catch(error => {
+            document.getElementById("result").textContent = error.message;
+        });
+}
+
+
+
+</script>
